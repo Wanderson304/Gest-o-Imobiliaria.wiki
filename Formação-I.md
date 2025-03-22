@@ -16,6 +16,7 @@
 
 [Saiba como fazer um contrato de aluguel para evitar problemas?](https://www.youtube.com/watch?v=DstvPHfQt3s) <br>
 [Como fazer um Contrato de Locação de Imóvel - Passo a Passov](https://www.youtube.com/watch?v=KhKPhaav-WI) <br>
+[Lei do Inquilinato” (8.245/91): artigos mais utilizados em imobiliária - Anelise Barrios](https://www.youtube.com/watch?v=K0KjcRMmGuc) <br>
 
 
 
